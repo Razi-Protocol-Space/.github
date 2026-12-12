@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="76" viewBox="0 0 480 76" role="img" aria-labelledby="titre">
+  <title id="titre">Modpack Razi Protocol — 10 étoiles et 4 forks au 12 décembre 2026</title>
+  <rect x="1" y="1" width="478" height="74" rx="8" fill="#192027" stroke="#424c55"/>
+  <path d="M22 51V40h6v11zm10 0V32h6v19zm10 0V24h6v27z" fill="#f3a55a"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="64" y="33" fill="#f5f6f7" font-size="16" font-weight="600">Modpack Razi Protocol</text>
+    <text x="64" y="54" fill="#b9c3cc" font-size="13">10 étoiles · 4 forks · Au 12 décembre 2026</text>
+  </g>
+</svg>
